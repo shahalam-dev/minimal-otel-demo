@@ -1,0 +1,35 @@
+{
+  "name": "minimal-otel-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shahalam-dev/minimal-otel-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shahalam-dev/minimal-otel-demo/issues"
+  },
+  "homepage": "https://github.com/shahalam-dev/minimal-otel-demo#readme",
+  "dependencies": {
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.67.3",
+    "@opentelemetry/exporter-trace-otlp-grpc": "^0.209.0",
+    "@opentelemetry/instrumentation-express": "^0.57.1",
+    "@opentelemetry/instrumentation-http": "^0.209.0",
+    "@opentelemetry/resources": "^2.3.0",
+    "@opentelemetry/sdk-node": "^0.209.0",
+    "@opentelemetry/semantic-conventions": "^1.38.0",
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "prom-client": "^15.1.3"
+  }
+}
